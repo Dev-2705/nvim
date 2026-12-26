@@ -40,3 +40,7 @@ end)
 vim.opt.tabstop=4
 vim.opt.shiftwidth=4
 vim.opt.expandtab=true
+
+-- Clipboard
+vim.g.clipboard = "wl-copy"
+vim.opt.clipboard = "unnamedplus"
